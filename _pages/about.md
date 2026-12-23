@@ -23,6 +23,9 @@ Before starting my PhD, I worked as a machine learning research and development 
 
 ### 2026
 
+- [**Contrastive Explanations in Quantitative Bipolar Argumentation Frameworks**](https://openreview.net/forum?id=Xf8reOE0v7#discussion)<br>
+  **X. Yin**, N. Potyka,  A. Rago, F. Toni<br>
+  *The 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS)*
 - [**Latent Debate: A Surrogate Framework for Interpreting LLM Thinking towards Binary Decisions**](https://arxiv.org/abs/2512.01909)<br>
   L. Chen\*, **X. Yin**\*, F. Toni<br>
   *Conference on Neural Information Processing Systems (NeurIPS 2026)* · [Code](https://github.com/XiangYin2021/LatentDebate)
